@@ -67,7 +67,7 @@ def system_status():
     return {
         "mode": settings.app_mode,
         "backend": {
-            "status": "healthy_system",
+            "status": "healthy_ssb",
             "uptime": f"{hours:02d}h {minutes:02d}m {seconds:02d}s",
             "python_version": sys.version.split()[0],
             "platform": platform.system(),
